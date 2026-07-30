@@ -1,0 +1,14 @@
+# Node modules
+/node_modules
+
+# Env files
+.env
+.env.*
+node_modules/
+.env
+node_modules/
+.env
+src/utils/serviceAccountKey.json
+*.json
+src/utils/serviceAccountKey.json
+*.json

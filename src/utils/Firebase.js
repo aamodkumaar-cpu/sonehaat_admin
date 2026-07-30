@@ -1,0 +1,4 @@
+{
+    SERVER_KEY="BJ7v2nsz4P8np9xvgsuYhDrjB7Bek85bb1exWLesVYrLqylJiolh5BOAbc6O8htQ_B8hjbse9VW4RhOGQh7Fhgg",
+    SENDER_ID="1059073160975"
+}
